@@ -1,0 +1,20 @@
+{
+  "name": "shazamio",
+  "package": "shazamio",
+  "version": "1.0.0",
+  "title": "مكتبة shazamio — مكتبة shazamio للغة APL للغة APL",
+  "description": "مكتبة shazamio للغة APL. كلمات عربية للغة APL تلف حزمة shazamio.",
+  "entry": "shazamio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "shazamio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "shazamio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-shazamio"
+}
